@@ -1,0 +1,8 @@
+# Dependências de Node
+node_modules/
+
+# Variáveis de ambiente e credenciais
+.env
+
+# Arquivos e diretórios locais específicos
+file/
